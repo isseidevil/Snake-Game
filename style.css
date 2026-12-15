@@ -1,0 +1,143 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(
+        circle at top,
+        #252044,
+        #100e1c 55%,
+        #080810
+    );
+
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+.game-container {
+    width: 460px;
+    max-width: 95%;
+    padding: 30px;
+
+    text-align: center;
+
+    background: rgba(30, 27, 50, 0.85);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    border-radius: 24px;
+
+    box-shadow: 0 0 50px rgba(124, 58, 237, 0.15);
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    color: #a3ffbf;
+
+    text-shadow: 0 0 15px rgba(34, 255, 120, 0.5);
+
+    margin-bottom: 22px;
+}
+
+.score-board {
+    display: inline-block;
+
+    padding: 12px 30px;
+    margin-bottom: 20px;
+
+    background: #121021;
+    border: 1px solid #7545d8;
+    border-radius: 12px;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: #c4b5fd;
+}
+
+#score {
+    color: #4ade80;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    aspect-ratio: 1;
+
+    margin: auto;
+
+    background-color: #0b1020;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+
+    background-size: 20px 20px;
+
+    border: 2px solid #4ade80;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 15px rgba(74, 222, 128, 0.3),
+        inset 0 0 20px rgba(74, 222, 128, 0.05);
+}
+
+#message {
+    margin: 22px 0;
+    font-size: 15px;
+    color: #c4b5fd;
+}
+
+button {
+    padding: 13px 35px;
+
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+
+    border: none;
+    border-radius: 10px;
+
+    color: #07130b;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.25);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.5);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.instructions {
+    margin-top: 22px;
+    color: #9995b5;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 480px) {
+    .game-container {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
