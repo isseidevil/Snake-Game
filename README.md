@@ -24,4 +24,4 @@ A simple browser-based Snake Game built using HTML, CSS and Vanilla JavaScript.
 5. Avoid hitting walls and yourself.
 
 ## Live Demo
-Add your GitHub Pages link here.
+(https://isseidevil.github.io/Snake-Game/)
